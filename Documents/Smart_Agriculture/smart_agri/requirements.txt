@@ -1,0 +1,91 @@
+# ============================================================
+# Smart Agriculture – Crop Yield Optimization
+# requirements.txt  |  Python 3.10+
+# ============================================================
+
+# ── Core Scientific Stack ────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.0
+joblib==1.4.2
+
+# ── ML Models ───────────────────────────────────────────────
+xgboost==2.0.3
+lightgbm==4.3.0
+optuna==3.6.1
+optuna-integration==3.6.0
+shap==0.45.1
+
+# ── Deep Learning – PyTorch ──────────────────────────────────
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+
+# ── HuggingFace Ecosystem ────────────────────────────────────
+transformers==4.41.2
+datasets==2.19.2
+tokenizers==0.19.1
+accelerate==0.30.1
+peft==0.11.1
+bitsandbytes==0.43.1
+trl==0.9.4
+sentencepiece==0.2.0
+evaluate==0.4.2
+seqeval==1.2.2
+
+# ── FastAPI & Serving ────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+httpx==0.27.0
+aiofiles==23.2.1
+pydantic==2.7.3
+pydantic-settings==2.3.3
+
+# ── Streamlit UI ─────────────────────────────────────────────
+streamlit==1.35.0
+streamlit-option-menu==0.3.13
+plotly==5.22.0
+altair==5.3.0
+
+# ── Database ─────────────────────────────────────────────────
+sqlalchemy==2.0.30
+alembic==1.13.1
+aiosqlite==0.20.0
+
+# ── Vector Store ─────────────────────────────────────────────
+faiss-cpu==1.8.0
+chromadb==0.5.3
+
+# ── Ollama Client ────────────────────────────────────────────
+ollama==0.2.1
+
+# ── Image Processing ─────────────────────────────────────────
+Pillow==10.3.0
+opencv-python-headless==4.10.0.82
+albumentations==1.4.8
+
+# ── Data Visualization ───────────────────────────────────────
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv==1.0.1
+loguru==0.7.2
+tenacity==8.3.0
+tqdm==4.66.4
+click==8.1.7
+rich==13.7.1
+schedule==1.2.2
+pyarrow==16.1.0
+
+# ── Testing ──────────────────────────────────────────────────
+pytest==8.2.2
+pytest-asyncio==0.23.7
+httpx==0.27.0
+
+# ── Notebook ─────────────────────────────────────────────────
+ipykernel==6.29.4
+jupyter==1.0.0
+nbformat==5.10.4

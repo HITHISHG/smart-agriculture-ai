@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment / secrets
+.env
+
+# Data files (too large for GitHub)
+data/raw/
+data/processed/
+data/synthetic/
+data/smart_agri.db
+*.db
+*.csv
+
+# Model files (too large for GitHub)
+models/checkpoints/*.pkl
+models/checkpoints/*.pt
+models/checkpoints/*.pth
+models/quantized/
+models/faiss_index/
+models/chroma/
+
+# Images (200+ files, skip)
+data/images/
+
+# OS
+.DS_Store
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
